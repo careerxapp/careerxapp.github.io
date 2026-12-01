@@ -217,6 +217,18 @@ button {
   height: 16px;
 }
 
+.nav-actions .btn-sm {
+  padding: 8px 15px;
+  font-size: 0.86rem;
+  gap: 7px;
+  border-radius: 9px;
+}
+
+.nav-actions .btn-sm .btn-icon {
+  width: 14px;
+  height: 14px;
+}
+
 .btn-play {
   padding: 13px 24px;
   background: linear-gradient(135deg, var(--blue-primary), var(--blue-deep));
@@ -1228,8 +1240,8 @@ button {
   display: block;
   font-family: var(--font-heading);
   color: #ffffff;
-  font-size: 1.02rem;
-  line-height: 1.35;
+  font-size: 0.95rem;
+  line-height: 1.25;
 }
 
 .footer-slogan {
@@ -1543,6 +1555,13 @@ button {
     border-radius: 9px;
   }
 
+  .nav-actions .btn-sm {
+    padding: 7px 13px;
+    font-size: 0.82rem;
+    gap: 6px;
+    border-radius: 9px;
+  }
+
   .hero {
     padding: 32px 0 56px;
   }
@@ -1682,8 +1701,14 @@ button {
   }
 
   .nav-actions .btn-sm {
-    padding: 8px 12px;
-    font-size: 0.82rem;
-    gap: 6px;
+    padding: 6px 11px;
+    font-size: 0.78rem;
+    gap: 5px;
+    border-radius: 8px;
+  }
+
+  .nav-actions .btn-sm .btn-icon {
+    width: 13px;
+    height: 13px;
   }
 }
