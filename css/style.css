@@ -115,7 +115,7 @@ button {
   gap: 8px;
   font-family: var(--font-heading);
   font-weight: 800;
-  font-size: 1.78rem;
+  font-size: 1.85rem;
   color: var(--text-heading);
   letter-spacing: -0.02em;
   flex-shrink: 0;
@@ -1546,7 +1546,7 @@ button {
   }
 
   .brand {
-    font-size: 1.38rem;
+    font-size: 1.45rem;
     gap: 8px;
   }
 
@@ -1681,7 +1681,7 @@ button {
   }
 
   .brand {
-    font-size: 1.22rem;
+    font-size: 1.3rem;
     gap: 7px;
   }
 
