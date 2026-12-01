@@ -1240,8 +1240,8 @@ button {
   display: block;
   font-family: var(--font-heading);
   color: #ffffff;
-  font-size: 0.95rem;
-  line-height: 1.25;
+  font-size: 0.88rem;
+  line-height: 1.2;
 }
 
 .footer-slogan {
