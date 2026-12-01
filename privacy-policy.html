@@ -1,222 +1,280 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CareerX | Privacy Policy</title>
-    <link rel="icon" href="assets/logo.png" type="image/png">
-    <style>
-        * {
-            box-sizing: border-box;
-        }
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="description" content="Privacy Policy for CareerX (com.careerx.app). Learn how CareerX collects, uses, protects, and deletes your personal data.">
+		<title>Privacy Policy | CareerX</title>
+		<link rel="icon" href="assets/logo.png" type="image/png">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="css/style.css">
+	</head>
+	<body class="page-legal">
+		<header class="navbar" id="top">
+			<div class="container nav-inner">
+				<div class="nav-left">
+					<button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+						<span></span>
+						<span></span>
+						<span></span>
+					</button>
+					<a href="index.html" class="brand" aria-label="CareerX Home">
+						<img class="brand-logo" src="assets/logo.png" alt="CareerX Logo" width="44" height="44">
+						<span class="brand-name">Career<span class="brand-accent">X</span></span>
+					</a>
+				</div>
 
-        body {
-            margin: 0;
-            padding: 30px 15px;
-            background: #f4f6f9;
-            font-family: Arial, Helvetica, sans-serif;
-            color: #333;
-            line-height: 1.8;
-        }
+				<nav class="nav-menu" id="navMenu" aria-label="Primary Navigation">
+					<a href="index.html" class="nav-link">Home</a>
+					<a href="index.html#features" class="nav-link">Features</a>
+					<a href="index.html#screenshots" class="nav-link">Screenshots</a>
+					<a href="index.html#contact" class="nav-link">Contact</a>
+				</nav>
 
-        .container {
-            max-width: 900px;
-            margin: auto;
-            background: #ffffff;
-            border-radius: 12px;
-            padding: 40px;
-            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.10);
-        }
+				<div class="nav-actions">
+					<a class="btn btn-primary btn-sm"
+						href="https://play.google.com/store/apps/details?id=com.careerx.app"
+						target="_blank"
+						rel="noopener noreferrer">
+						<svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+							<path d="M3.609 1.814L13.792 12 3.61 22.186c-.198-.198-.31-.47-.31-.762V2.576c0-.292.112-.564.31-.762zM15.207 13.414l2.585 2.586-11.834 6.76 9.249-9.346zm0-2.828L5.958 1.24l11.834 6.76-2.585 2.586zm1.414 1.414l3.965 2.266c.642.367 1.014.992 1.014 1.734s-.372 1.367-1.014 1.734l-3.965 2.266-2.414-2.414 2.414-2.414z"/>
+						</svg>
+						<span>Get App</span>
+					</a>
+				</div>
+			</div>
+		</header>
 
-        h1 {
-            text-align: center;
-            color: #1976d2;
-            margin-bottom: 10px;
-            font-size: 38px;
-        }
+		<main>
+			<section class="legal-header">
+				<div class="container">
+					<div class="legal-breadcrumb">
+						<a href="index.html">Home</a>
+						<span aria-hidden="true">/</span>
+						<span>Privacy Policy</span>
+					</div>
+					<h1>Privacy Policy</h1>
+					<div class="legal-meta">
+						<span>Application: <strong>CareerX (com.careerx.app)</strong></span>
+						<span>Last Updated: <strong>December 1, 2026</strong></span>
+					</div>
+				</div>
+			</section>
 
-        .subtitle {
-            text-align: center;
-            color: #666;
-            font-size: 18px;
-            margin-bottom: 35px;
-        }
+			<section class="legal-section">
+				<div class="container legal-layout">
+					<aside class="legal-sidebar" aria-label="Privacy Policy sections">
+						<div class="legal-toc">
+							<h2>Contents</h2>
+							<a href="#info-collect">1. Information We Collect</a>
+							<a href="#how-collect">2. When We Collect Data</a>
+							<a href="#how-use">3. How We Use Information</a>
+							<a href="#permissions-docs">4. Permissions &amp; Document Tools</a>
+							<a href="#third-party">5. Third-Party Services</a>
+							<a href="#ad-consent">6. Advertising &amp; Consent</a>
+							<a href="#security">7. Data Protection &amp; Security</a>
+							<a href="#account-deletion">8. Account &amp; Data Deletion</a>
+							<a href="#children">9. Children's Privacy</a>
+							<a href="#changes">10. Policy Updates</a>
+							<a href="#contact">11. Contact Us</a>
+						</div>
+					</aside>
 
-        h2 {
-            color: #1976d2;
-            margin-top: 35px;
-            border-bottom: 2px solid #eeeeee;
-            padding-bottom: 8px;
-            font-size: 22px;
-        }
+					<article class="legal-content">
+						<p class="legal-intro">
+							This Privacy Policy explains how <strong>CareerX</strong> ("we", "our", or "us") collects, uses, stores, and protects your personal information when you use our mobile application. By downloading, accessing, or using CareerX, you agree to the collection and use of information in accordance with this policy.
+						</p>
 
-        p, ul, li {
-            font-size: 16px;
-        }
+						<section id="info-collect">
+							<h2>1. Information We Collect</h2>
+							<p>We may collect the following types of information to provide and improve our services:</p>
+							<ul>
+								<li><strong>Personal Identification:</strong> Name, email address, phone number, and optional profile photo URL when you register an account, sign in, or update your profile.</li>
+								<li><strong>Academic &amp; Career Profile:</strong> Target role, experience level, educational history, graduation year, work experience, skills, projects, certifications, languages, resume data, mock test scores, applied job records, and saved study notes that you voluntarily provide.</li>
+								<li><strong>Feedback &amp; Support Submissions:</strong> Name, email address, phone number, subject, and message details when you submit feedback through our in-app feedback form or contact us by email.</li>
+								<li><strong>Device &amp; Diagnostics Data:</strong> Non-personally identifiable information such as app usage analytics, performance diagnostics, operating system version, and anonymous installation or advertising identifiers.</li>
+							</ul>
+						</section>
 
-        ul {
-            padding-left: 22px;
-        }
+						<section id="how-collect">
+							<h2>2. When and How We Collect Information</h2>
+							<p>We collect personal information directly when you:</p>
+							<ul>
+								<li>Create an account or sign in using Firebase Authentication or Google Sign-In (or browse in Guest mode with local preferences).</li>
+								<li>Build, edit, or export an ATS resume using our resume tools.</li>
+								<li>Participate in mock tests, quizzes, or career roadmaps.</li>
+								<li>Submit feedback, report an issue, or contact our support team.</li>
+							</ul>
+						</section>
 
-        li {
-            margin-bottom: 8px;
-        }
+						<section id="how-use">
+							<h2>3. How We Use Your Information</h2>
+							<p>The information collected is used solely to:</p>
+							<ul>
+								<li>Provide, maintain, and optimize application features and user accounts.</li>
+								<li>Generate ATS-friendly resumes and export them in PDF format to your device.</li>
+								<li>Deliver personalized career roadmaps and track mock test progress.</li>
+								<li>Notify you about relevant hiring drives, interview tips, and application updates via Firebase Cloud Messaging.</li>
+								<li>Review and respond to user feedback and support inquiries.</li>
+								<li>Diagnose crashes and improve app stability and security.</li>
+							</ul>
+						</section>
 
-        .email {
-            font-weight: bold;
-            color: #1976d2;
-        }
+						<section id="permissions-docs">
+							<h2>4. Device Permissions &amp; Document Tools</h2>
+							<p>To perform certain core tasks, CareerX may request device permissions and process user-selected files as follows:</p>
+							<ul>
+								<li><strong>Storage Access (Scoped):</strong> Used to save your generated Resume PDFs, exported images, and converted documents to your device Downloads folder, and to let you pick files you explicitly select for conversion or compression. We do not scan, browse, or collect unrelated personal files from your device.</li>
+								<li><strong>Document Scanner &amp; On-Device Utilities:</strong> Tools such as Document Scan (powered by Google ML Kit Document Scanner), Image to PDF, PDF to Image, Merge/Split/Compress PDF, and image format tools process your selected images and documents locally on your device.</li>
+								<li><strong>Server-Assisted Document Conversion:</strong> Certain file conversions (Word to PDF, Excel to PDF, PowerPoint to PDF, and PDF to Word) temporarily transmit your selected file (along with your account email or Guest label for operational logging) to our dedicated conversion service solely to perform the requested conversion. The original uploaded file is deleted immediately after conversion completes, and the converted output file is automatically deleted within seconds after delivery. Converted files are not retained or shared.</li>
+								<li><strong>Notifications:</strong> Used solely to deliver optional alerts regarding mock exams, job updates, and important announcements. You can disable notifications anytime in your in-app Settings or device settings.</li>
+							</ul>
+						</section>
 
-        .button {
-            display: inline-block;
-            margin-top: 35px;
-            padding: 12px 24px;
-            background: #1976d2;
-            color: white;
-            text-decoration: none;
-            border-radius: 8px;
-            font-size: 16px;
-            font-weight: bold;
-            transition: .3s;
-        }
+						<section id="third-party">
+							<h2>5. Third-Party Services</h2>
+							<p>CareerX integrates with trusted, industry-standard third-party services:</p>
+							<ul>
+								<li><strong>Firebase Authentication &amp; Google Sign-In (Google LLC):</strong> Secure user registration and token-based authentication.</li>
+								<li><strong>Firebase Cloud Firestore (Google LLC):</strong> Secure cloud database storage for user profile, test history, applied job tracking, and notes.</li>
+								<li><strong>Firebase Cloud Messaging (Google LLC):</strong> Secure push notification delivery.</li>
+								<li><strong>Firebase Analytics (Google LLC):</strong> Anonymous app usage and diagnostic monitoring.</li>
+								<li><strong>Google AdMob (Google LLC):</strong> Displaying non-intrusive advertisements to keep CareerX accessible to users worldwide.</li>
+								<li><strong>Google Play Services &amp; ML Kit:</strong> Core application updates, in-app review prompts, and on-device document scanning.</li>
+							</ul>
+							<p>
+								These third parties handle your data under their own strict privacy policies and confidentiality agreements.
+							</p>
+						</section>
 
-        .button:hover {
-            background: #1259a8;
-        }
+						<section id="ad-consent">
+							<h2>6. Advertising &amp; Consent (GDPR, UK GDPR, and US State Regulations)</h2>
+							<p>
+								CareerX displays advertisements provided by Google AdMob. In accordance with the General Data Protection Regulation (GDPR), the UK GDPR, and applicable US state privacy laws (such as CCPA/CPRA):
+							</p>
+							<ul>
+								<li><strong>User Consent (Google UMP):</strong> When accessing CareerX in regions where consent is legally required (including the European Economic Area, the United Kingdom, Switzerland, and regulated US states), users are presented with a Consent Management Form powered by Google's User Messaging Platform (UMP). You can consent to, decline, or manage individual ad personalization and measurement choices.</li>
+								<li><strong>Withdrawing or Changing Ad Consent:</strong> Where applicable by regional law, you can withdraw or modify your ad consent choices at any time directly within the app by navigating to: <em>CareerX App &gt; Settings &gt; Ad Privacy Settings</em>.</li>
+								<li><strong>Non-Sale of Personal Data:</strong> We do not sell, rent, or trade your personal information. AdMob may utilize anonymous advertising identifiers (AD_ID) and device information to serve and measure ads in accordance with Google's Privacy Policy.</li>
+							</ul>
+						</section>
 
-        .footer {
-            text-align: center;
-            margin-top: 45px;
-            color: #777;
-            font-size: 14px;
-        }
+						<section id="security">
+							<h2>7. Data Protection &amp; Security</h2>
+							<p>
+								We value your trust and implement industry-standard safeguards to protect your personal information. Communications between CareerX and cloud services such as Firebase and Google services are encrypted in transit using HTTPS/TLS. We do not sell, rent, or trade your personal information to third-party data brokers or advertisers.
+							</p>
+						</section>
 
-        @media(max-width:700px) {
-            .container {
-                padding: 25px;
-            }
-            h1 {
-                font-size: 30px;
-            }
-        }
-    </style>
-</head>
-<body>
+						<section id="account-deletion" class="legal-callout">
+							<h2>8. Account &amp; Data Deletion</h2>
+							<p>
+								In compliance with Google Play's Account Deletion Policy, CareerX provides two convenient ways to permanently delete your account and all associated personal data:
+							</p>
+							<p><strong>1. In-App Account Deletion (Instant &amp; Self-Service):</strong></p>
+							<ul>
+								<li>Open the <strong>CareerX</strong> application.</li>
+								<li>Navigate to either <strong>Profile</strong> or <strong>Settings</strong>.</li>
+								<li>Scroll to the bottom and tap <strong>Delete Account</strong>.</li>
+								<li>Review the confirmation prompt and confirm deletion (recent sign-in verification may be required for account security).</li>
+								<li>Your Firebase Authentication account credentials, Cloud Firestore user profile, saved preferences, and cached local profile data are immediately and permanently erased.</li>
+							</ul>
 
-<div class="container">
+							<p><strong>2. Web / Email Deletion Request:</strong></p>
+							<p>
+								If you have uninstalled the app or prefer to request deletion remotely, please send an email from your registered email address to:
+							</p>
+							<ul>
+								<li>Email: <a class="legal-email" href="mailto:careerx.app@gmail.com">careerx.app@gmail.com</a></li>
+								<li>Subject: <strong>Account Deletion Request - CareerX</strong></li>
+								<li>Body: State your registered email address and request account deletion.</li>
+							</ul>
+							<p>
+								<strong>Data Retention &amp; Deletion Scope:</strong> Upon receiving and verifying your request, we permanently delete your authentication record, name, email address, phone number, profile photo link, resume profile data, mock test history, and saved records from our systems within <strong>7 business days</strong>. No residual personal data is retained after deletion.
+							</p>
+						</section>
 
-    <h1>Privacy Policy</h1>
-    <div class="subtitle">CareerX (com.careerx.app)</div>
+						<section id="children">
+							<h2>9. Children's Privacy</h2>
+							<p>
+								CareerX is designed for students, job seekers, and working professionals. Our application is not directed at children under the age of 13, and we do not knowingly collect personal information from children under 13.
+							</p>
+						</section>
 
-    <p>
-        This Privacy Policy explains how <strong>CareerX</strong> ("we", "our", or "us") collects, uses, stores, and protects your personal information when you use our mobile application. By downloading, accessing, or using CareerX, you agree to the collection and use of information in accordance with this policy.
-    </p>
+						<section id="changes">
+							<h2>10. Changes to This Privacy Policy</h2>
+							<p>
+								We may update our Privacy Policy periodically. We encourage you to review this page periodically for any updates. Continued use of the application following the posting of changes constitutes acceptance of those changes.
+							</p>
+						</section>
 
-    <h2>1. Information We Collect</h2>
-    <p>We may collect the following types of information to provide and improve our services:</p>
-    <ul>
-        <li><strong>Personal Identification:</strong> Name, email address, and phone number when you register an account or sign in.</li>
-        <li><strong>Academic & Career Profile:</strong> Educational stream, graduation year, resume data, assessment scores, and bookmarked notes that you voluntarily input.</li>
-        <li><strong>Device & Diagnostics Data:</strong> Non-personally identifiable information such as app crash logs, performance diagnostics, operating system version, and anonymous installation IDs.</li>
-    </ul>
+						<section id="contact">
+							<h2>11. Contact Us</h2>
+							<p>
+								If you have any questions, concerns, or requests regarding this Privacy Policy, please contact our support team at:
+							</p>
+							<p><a class="legal-email" href="mailto:careerx.app@gmail.com">careerx.app@gmail.com</a></p>
+						</section>
 
-    <h2>2. When and How We Collect Information</h2>
-    <p>
-        We collect personal information directly when you:
-    </p>
-    <ul>
-        <li>Create an account or sign in using Firebase Authentication or Google Sign-In.</li>
-        <li>Build or edit an ATS resume using our resume tools.</li>
-        <li>Participate in mock tests, quizzes, or career roadmaps.</li>
-        <li>Submit feedback, report an issue, or contact our support team.</li>
-    </ul>
+						<div class="legal-footer-actions">
+							<a href="index.html" class="btn btn-outline">Back to Home</a>
+							<a href="terms-and-conditions.html" class="btn btn-primary btn-sm">Read Terms &amp; Conditions</a>
+						</div>
+					</article>
+				</div>
+			</section>
+		</main>
 
-    <h2>3. How We Use Your Information</h2>
-    <p>The information collected is used solely to:</p>
-    <ul>
-        <li>Provide, maintain, and optimize application features and user accounts.</li>
-        <li>Generate ATS-friendly resumes and export them in PDF format to your device.</li>
-        <li>Deliver personalized career roadmaps and track mock test progress.</li>
-        <li>Notify you about relevant hiring drives, interview tips, and application updates via Firebase Cloud Messaging.</li>
-        <li>Diagnose crashes and improve app stability and security.</li>
-    </ul>
+		<footer class="footer">
+			<div class="container">
+				<div class="footer-grid">
+					<div class="footer-brand">
+						<div class="footer-logo-row">
+							<img src="assets/logo.png" alt="CareerX Logo" width="48" height="48">
+							<div>
+								<strong>CareerX - Accelerate Your Professional Journey</strong>
+								<p class="footer-slogan"><em>Everything you need to Prepare, Practice &amp; Get Hired!</em></p>
+							</div>
+						</div>
+						<p class="footer-desc">Curated roadmaps, interview preparation, ATS resumes, and smart student tools.</p>
+					</div>
 
-    <h2>4. Device Permissions</h2>
-    <p>
-        To perform certain core tasks, CareerX may request device permissions:
-    </p>
-    <ul>
-        <li><strong>Storage Access (Scoped):</strong> Required solely to save your generated Resume PDFs or download study materials to your device. We do not inspect, read, or upload other personal files from your phone.</li>
-        <li><strong>Notifications:</strong> Used solely to deliver optional alerts regarding mock exams, job updates, and important announcements. You can disable notifications anytime in your device settings.</li>
-    </ul>
+					<div class="footer-col">
+						<h4>Explore</h4>
+						<a href="index.html">Home</a>
+						<a href="index.html#features">Features</a>
+						<a href="index.html#screenshots">Screenshots</a>
+						<a href="index.html#about">About Us</a>
+						<a href="index.html#faq">FAQ</a>
+						<a href="index.html#contact">Contact</a>
+					</div>
 
-    <h2>5. Third-Party Services</h2>
-    <p>CareerX integrates with trusted, industry-standard third-party services:</p>
-    <ul>
-        <li><strong>Firebase Authentication (Google LLC):</strong> Secure user registration and token-based authentication.</li>
-        <li><strong>Firebase Cloud Firestore (Google LLC):</strong> Secure cloud database storage for user profile, test history, and notes.</li>
-        <li><strong>Firebase Cloud Messaging (Google LLC):</strong> Secure push notification delivery.</li>
-        <li><strong>Firebase Analytics & Crash Reporting (Google LLC):</strong> Anonymous diagnostic and performance monitoring.</li>
-        <li><strong>Google AdMob (Google LLC):</strong> Displaying non-intrusive advertisements to keep CareerX accessible to users worldwide.</li>
-        <li><strong>Google Play Services:</strong> Core application updates and in-app review prompts.</li>
-    </ul>
-    <p>
-        These third parties handle your data under their own strict privacy policies and confidentiality agreements.
-    </p>
+					<div class="footer-col">
+						<h4>Legal &amp; App</h4>
+						<a href="privacy-policy.html">Privacy Policy</a>
+						<a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+						<a href="privacy-policy.html#account-deletion">Account Deletion</a>
+						<a href="https://t.me/CareerXOfficial" target="_blank" rel="noopener noreferrer">Telegram Community</a>
+						<a href="https://play.google.com/store/apps/details?id=com.careerx.app" target="_blank" rel="noopener noreferrer">Google Play</a>
+					</div>
+				</div>
 
-    <h2>6. Advertising & Consent (GDPR, UK GDPR, and US State Regulations)</h2>
-    <p>
-        CareerX displays advertisements provided by Google AdMob. In accordance with the General Data Protection Regulation (GDPR), the UK GDPR, and applicable US state privacy laws (such as CCPA/CPRA):
-    </p>
-    <ul>
-        <li><strong>User Consent (Google UMP):</strong> When accessing CareerX in regions where consent is legally required (including the European Economic Area, the United Kingdom, Switzerland, and certain US states), users are presented with a Consent Management Form powered by Google's User Messaging Platform (UMP). You can consent to, decline, or manage individual ad personalization and measurement choices.</li>
-        <li><strong>Withdrawing or Changing Ad Consent:</strong> You have the right to withdraw or modify your ad consent choices at any time directly within the app by navigating to:<br>
-        <em>CareerX App &gt; Settings &gt; Ad Privacy &amp; Consent</em>.</li>
-        <li><strong>Non-Sale of Personal Data:</strong> We do not sell, rent, or trade your personal information. AdMob may utilize anonymous advertising identifiers (AD_ID) and device information to serve and measure ads in accordance with Google's Privacy Policy.</li>
-    </ul>
+				<div class="footer-bottom">
+					<p>&copy; CareerX. All Rights Reserved.</p>
+					<span class="footer-dot" aria-hidden="true">|</span>
+					<p>Support: <a href="mailto:careerx.app@gmail.com">careerx.app@gmail.com</a></p>
+				</div>
+			</div>
+		</footer>
 
-    <h2>7. Data Protection & Security</h2>
-    <p>
-        We value your trust and implement industry-standard safeguards to protect your personal information. All communications between CareerX and our cloud services are encrypted in transit using SSL/TLS encryption. We do not sell, rent, or trade your personal information to third-party data brokers or advertisers.
-    </p>
+		<button id="backToTop" class="back-to-top" type="button" aria-label="Go to top" title="Go to top">
+			<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+				<polyline points="18 15 12 9 6 15"></polyline>
+			</svg>
+		</button>
 
-    <h2>8. Account Deletion and Data Retention</h2>
-    <p>
-        You have the complete right to request the permanent deletion of your CareerX account and all associated personal data at any time.
-    </p>
-    <p><strong>To request account deletion:</strong></p>
-    <ul>
-        <li>Send an email to <span class="email">careerx.app@gmail.com</span> from your registered email address.</li>
-        <li>Subject line: <strong>Account Deletion Request - CareerX</strong>.</li>
-        <li>Include your registered email address and name.</li>
-    </ul>
-    <p>
-        Upon receipt and verification of your request, your account, profile data, test history, and saved resumes will be permanently deleted from our database within <strong>7 business days</strong>.
-    </p>
-
-    <h2>9. Children's Privacy</h2>
-    <p>
-        CareerX is designed for students, job seekers, and working professionals. Our application is not directed at children under the age of 13, and we do not knowingly collect personal information from children under 13.
-    </p>
-
-    <h2>10. Changes to This Privacy Policy</h2>
-    <p>
-        We may update our Privacy Policy periodically. We encourage you to review this page periodically for any updates. Continued use of the application following the posting of changes constitutes acceptance of those changes.
-    </p>
-
-    <h2>11. Contact Us</h2>
-    <p>
-        If you have any questions, concerns, or requests regarding this Privacy Policy, please contact our support team at:
-    </p>
-    <p class="email">careerx.app@gmail.com</p>
-
-    <a href="index.html" class="button">← Back to Home</a>
-
-    <div class="footer">
-        © CareerX. All Rights Reserved.
-    </div>
-
-</div>
-
-</body>
+		<script src="js/main.js"></script>
+	</body>
 </html>
