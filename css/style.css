@@ -701,7 +701,7 @@ button {
   transition: transform 0.35s ease;
 }
 
-.screen-trigger img[src$="home.jpg"] {
+.screen-trigger img[src$="home.webp"] {
   aspect-ratio: 1500 / 2500;
 }
 
