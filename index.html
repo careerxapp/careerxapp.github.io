@@ -11,141 +11,621 @@
 		<meta property="og:description" content="Your all-in-one companion for career roadmaps, exam prep, ATS resume builder, handwritten notes, and student tools.">
 		<meta property="og:image" content="assets/logo.png">
 		<meta property="og:type" content="website">
-		
+
 		<meta name="twitter:card" content="summary_large_image">
 		<meta name="twitter:title" content="CareerX - Career Roadmaps, Prep & Tools">
 		<meta name="twitter:description" content="Master your career journey with structured industry roadmaps, mock test assessments, interview prep, and ATS resume tools.">
 		<meta name="twitter:image" content="assets/logo.png">
 
-		<title>CareerX - Career Roadmaps, Exam Prep & Tools</title>
+		<title>CareerX - Career Roadmaps, Exam Prep &amp; Tools</title>
 
 		<link rel="icon" href="assets/logo.png" type="image/png">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
 		<link rel="stylesheet" href="css/style.css">
 	</head>
 	<body>
-		<header class="hero">
-			<img class="logo" src="assets/logo.png" alt="CareerX Logo">
-			<h1>CareerX</h1>
-			<p>Your All-in-One Career Growth, Roadmaps & Preparation Companion</p>
-			<p>Accelerate your career journey with curated industry roadmaps, mock test assessments, ATS-friendly resume builder, study notes, and smart utility tools.</p>
-			
-			<a class="btn"
-				href="https://play.google.com/store/apps/details?id=com.careerx.app"
-				target="_blank"
-				rel="noopener noreferrer">Download on Google Play
-			</a>
+		<header class="navbar" id="top">
+			<div class="container nav-inner">
+				<div class="nav-left">
+					<button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+						<span></span>
+						<span></span>
+						<span></span>
+					</button>
+					<a href="index.html" class="brand" aria-label="CareerX Home">
+						<img class="brand-logo" src="assets/logo.png" alt="CareerX Logo" width="44" height="44">
+						<span class="brand-name">Career<span class="brand-accent">X</span></span>
+					</a>
+				</div>
+
+				<nav class="nav-menu" id="navMenu" aria-label="Primary Navigation">
+					<a href="#top" class="nav-link is-active">Home</a>
+					<a href="#features" class="nav-link">Features</a>
+					<a href="#screenshots" class="nav-link">Screenshots</a>
+					<a href="#contact" class="nav-link">Contact</a>
+				</nav>
+
+				<div class="nav-actions">
+					<a class="btn btn-primary btn-sm"
+						href="https://play.google.com/store/apps/details?id=com.careerx.app"
+						target="_blank"
+						rel="noopener noreferrer">
+						<svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+							<path d="M3.609 1.814L13.792 12 3.61 22.186c-.198-.198-.31-.47-.31-.762V2.576c0-.292.112-.564.31-.762zM15.207 13.414l2.585 2.586-11.834 6.76 9.249-9.346zm0-2.828L5.958 1.24l11.834 6.76-2.585 2.586zm1.414 1.414l3.965 2.266c.642.367 1.014.992 1.014 1.734s-.372 1.367-1.014 1.734l-3.965 2.266-2.414-2.414 2.414-2.414z"/>
+						</svg>
+						<span>Get App</span>
+					</a>
+				</div>
+			</div>
 		</header>
 
-		<main class="container">
-			<section class="stats">
-				<div class="stat"><h2>100%</h2><span>Free to Learn</span></div>
-				<div class="stat"><h2>40+</h2><span>Smart Utilities & Tools</span></div>
-				<div class="stat"><h2>Top</h2><span>Curated Roadmaps</span></div>
-				<div class="stat"><h2>ATS Ready</h2><span>Resume Builder</span></div>
-			</section>
+		<main>
+			<section class="hero">
+				<div class="hero-bg" aria-hidden="true"></div>
+				<div class="container hero-grid">
+					<div class="hero-content">
+						<div class="hero-badge">
+							<span>Prepare. Practice. Get Hired.</span>
+						</div>
 
-			<h2>Why Choose CareerX?</h2>
-			
-			<section class="grid">
-				<div class="card">
-					<h3>🎯 Structured Roadmaps</h3>
-					<p>Step-by-step learning paths for Software Engineering, Data Science, Full Stack, Cloud, and emerging tech roles.</p>
-				</div>
-				<div class="card">
-					<h3>💼 Job & Walk-in Updates</h3>
-					<p>Stay informed about curated off-campus hiring drives, walk-ins, and verified entry-level job opportunities.</p>
-				</div>
-				<div class="card">
-					<h3>📝 Mock Tests & Quizzes</h3>
-					<p>Practice company-focused recruitment tests (TCS, Infosys, Hexaware) with real-time timers and solution reviews.</p>
-				</div>
-				<div class="card">
-					<h3>📄 ATS Resume Builder</h3>
-					<p>Build recruiter-ready, ATS-compliant resumes with customizable templates and instant PDF export directly on your phone.</p>
-				</div>
-				<div class="card">
-					<h3>📚 Handcrafted Study Notes</h3>
-					<p>High-yield study guides and programming notes covering C, C++, Java, Python, DSA, DBMS, and Web Development.</p>
-				</div>
-				<div class="card">
-					<h3>🛠️ Student & Document Utilities</h3>
-					<p>Essential daily tools including PDF conversion/compression, GPA/CGPA calculators, attendance planners, and salary hike estimators.</p>
-				</div>
-			</section>
+						<h1>
+							<span class="hero-brand-tag">CareerX</span>
+							<span class="hero-subhead">Your All-in-One Career Growth, Roadmaps &amp; Preparation Companion</span>
+						</h1>
 
-			<h2 class="mt">App Screenshots</h2>
-			
-			<section class="gallery">
-				<div class="phone">
-					<div class="screen">
-						<img src="assets/screen1.png" alt="CareerX Screen 1">
+						<p class="hero-lead">
+							Accelerate your career journey with curated industry roadmaps, mock test assessments, ATS-friendly resume builder, study notes, and smart utility tools.
+						</p>
+
+						<div class="hero-cta">
+							<a class="btn btn-play"
+								href="https://play.google.com/store/apps/details?id=com.careerx.app"
+								target="_blank"
+								rel="noopener noreferrer">
+								<svg class="play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+									<path d="M3.609 1.814L13.792 12 3.61 22.186c-.198-.198-.31-.47-.31-.762V2.576c0-.292.112-.564.31-.762zM15.207 13.414l2.585 2.586-11.834 6.76 9.249-9.346zm0-2.828L5.958 1.24l11.834 6.76-2.585 2.586zm1.414 1.414l3.965 2.266c.642.367 1.014.992 1.014 1.734s-.372 1.367-1.014 1.734l-3.965 2.266-2.414-2.414 2.414-2.414z"/>
+								</svg>
+								<span class="play-text">
+									<small>Available on Android</small>
+									<strong>Download on Google Play</strong>
+								</span>
+							</a>
+
+							<a class="btn btn-outline" href="#screenshots">
+								<span>Explore App Screens</span>
+								<svg class="btn-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+									<path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke-linecap="round" stroke-linejoin="round"/>
+								</svg>
+							</a>
+						</div>
 					</div>
-				</div>
-				<div class="phone">
-					<div class="screen">
-						<img src="assets/screen2.png" alt="CareerX Screen 2">
-					</div>
-				</div>
-				<div class="phone">
-					<div class="screen">
-						<img src="assets/screen3.jpeg" alt="CareerX Screen 3">
-					</div>
-				</div>
-				<div class="phone">
-					<div class="screen">
-						<img src="assets/screen4.png" alt="CareerX Screen 4">
-					</div>
-				</div>
-				<div class="phone">
-					<div class="screen">
-						<img src="assets/screen5.png" alt="CareerX Screen 5">
-					</div>
-				</div>
-				<div class="phone">
-					<div class="screen">
-						<img src="assets/screen6.png" alt="CareerX Screen 6">
-					</div>
-				</div>
-				<div class="phone">
-					<div class="screen">
-						<img src="assets/screen7.jpeg" alt="CareerX Screen 7">
-					</div>
-				</div>
-				<div class="phone">
-					<div class="screen">
-						<img src="assets/screen8.jpeg" alt="CareerX Screen 8">
-					</div>
-				</div>
-				<div class="phone">
-					<div class="screen">
-						<img src="assets/screen9.jpeg" alt="CareerX Screen 9">
-					</div>
-				</div>
-				<div class="phone">
-					<div class="screen">
-						<img src="assets/screen10.jpeg" alt="CareerX Screen 10">
+
+					<div class="hero-visual">
+						<div class="hero-screen-dock">
+							<div class="hero-screen-frame" id="heroScreenFrame">
+								<img id="heroPreviewImg" src="assets/home.jpg" alt="CareerX Home Dashboard preview">
+							</div>
+							<div class="hero-screen-nav" role="tablist" aria-label="Select CareerX screen preview">
+								<button type="button" class="stage-tab is-active" data-img="assets/home.jpg" data-ratio="home" data-alt="CareerX Home Dashboard preview" role="tab" aria-selected="true">
+									<span class="tab-dot" aria-hidden="true"></span>
+									<span>Home</span>
+								</button>
+								<button type="button" class="stage-tab" data-img="assets/jobs.jpg" data-ratio="tall" data-alt="CareerX Top MNC Jobs and Requirements preview" role="tab" aria-selected="false">
+									<span class="tab-dot" aria-hidden="true"></span>
+									<span>Jobs</span>
+								</button>
+								<button type="button" class="stage-tab" data-img="assets/roadmap.jpg" data-ratio="tall" data-alt="CareerX Step-by-Step Career Roadmaps preview" role="tab" aria-selected="false">
+									<span class="tab-dot" aria-hidden="true"></span>
+									<span>Roadmap</span>
+								</button>
+								<button type="button" class="stage-tab" data-img="assets/exam.jpg" data-ratio="tall" data-alt="CareerX Mock Tests and Exams preview" role="tab" aria-selected="false">
+									<span class="tab-dot" aria-hidden="true"></span>
+									<span>Mock Test</span>
+								</button>
+								<button type="button" class="stage-tab" data-img="assets/interview.jpg" data-ratio="tall" data-alt="CareerX HR and Technical Interview Prep preview" role="tab" aria-selected="false">
+									<span class="tab-dot" aria-hidden="true"></span>
+									<span>Interview</span>
+								</button>
+								<button type="button" class="stage-tab" data-img="assets/notes.jpg" data-ratio="tall" data-alt="CareerX Tech and Coding Study Notes preview" role="tab" aria-selected="false">
+									<span class="tab-dot" aria-hidden="true"></span>
+									<span>Study Notes</span>
+								</button>
+								<button type="button" class="stage-tab" data-img="assets/resume.jpg" data-ratio="tall" data-alt="CareerX ATS-Friendly Resume Builder preview" role="tab" aria-selected="false">
+									<span class="tab-dot" aria-hidden="true"></span>
+									<span>ATS Resume</span>
+								</button>
+								<button type="button" class="stage-tab" data-img="assets/tools.jpg" data-ratio="tall" data-alt="CareerX Smart Career and Utility Tools preview" role="tab" aria-selected="false">
+									<span class="tab-dot" aria-hidden="true"></span>
+									<span>Tools Hub</span>
+								</button>
+							</div>
+						</div>
 					</div>
 				</div>
 			</section>
-			
-			<h2 class="mt support-title">Support</h2>
-			<p>Need assistance or have feedback? Reach out to our team at:</p>
-			<p><a href="mailto:careerx.app@gmail.com">careerx.app@gmail.com</a></p>
 
-			<h2>Quick Links</h2>
-			<section class="quick-links">
-				<a href="privacy-policy.html">🔒 Privacy Policy</a>
-				<a href="terms-and-conditions.html">📄 Terms & Conditions</a>
+			<section class="stats-band" aria-label="CareerX Highlights">
+				<div class="container">
+					<div class="stats">
+						<div class="stat">
+							<div class="stat-value">100%</div>
+							<span class="stat-label">Free to Learn</span>
+						</div>
+						<div class="stat">
+							<div class="stat-value">40+</div>
+							<span class="stat-label">Smart Utilities &amp; Tools</span>
+						</div>
+						<div class="stat">
+							<div class="stat-value">Top</div>
+							<span class="stat-label">Curated Roadmaps</span>
+						</div>
+						<div class="stat">
+							<div class="stat-value">ATS Ready</div>
+							<span class="stat-label">Resume Builder</span>
+						</div>
+						<div class="stat">
+							<div class="stat-value">Apply</div>
+							<span class="stat-label">Top MNC Jobs</span>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="section" id="features">
+				<div class="container">
+					<div class="section-header">
+						<h2>Why Choose CareerX?</h2>
+						<p>Everything you need to prepare, practice, and get hired, organized in one focused mobile workspace.</p>
+					</div>
+
+					<div class="grid">
+						<article class="card">
+							<div class="card-icon icon-blue" aria-hidden="true">
+								<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+									<path d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" stroke-linecap="round" stroke-linejoin="round"/>
+								</svg>
+							</div>
+							<h3>Structured Roadmaps</h3>
+							<p>Step-by-step learning paths for Software Engineering, Data Science, Full Stack, Cloud, and emerging tech roles.</p>
+						</article>
+
+						<article class="card">
+							<div class="card-icon icon-amber" aria-hidden="true">
+								<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+									<path d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round"/>
+								</svg>
+							</div>
+							<h3>Job &amp; Walk-in Updates</h3>
+							<p>Stay informed about curated off-campus hiring drives, walk-ins, and verified entry-level job opportunities.</p>
+						</article>
+
+						<article class="card">
+							<div class="card-icon icon-indigo" aria-hidden="true">
+								<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+									<path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/>
+								</svg>
+							</div>
+							<h3>Mock Tests &amp; Quizzes</h3>
+							<p>Practice company-focused recruitment tests (TCS, Infosys, Hexaware) with real-time timers and solution reviews.</p>
+						</article>
+
+						<article class="card">
+							<div class="card-icon icon-emerald" aria-hidden="true">
+								<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+									<path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" stroke-linecap="round" stroke-linejoin="round"/>
+								</svg>
+							</div>
+							<h3>ATS Resume Builder</h3>
+							<p>Build recruiter-ready, ATS-compliant resumes with customizable templates and instant PDF export directly on your phone.</p>
+						</article>
+
+						<article class="card">
+							<div class="card-icon icon-blue" aria-hidden="true">
+								<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+									<path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" stroke-linecap="round" stroke-linejoin="round"/>
+								</svg>
+							</div>
+							<h3>Handcrafted Study Notes</h3>
+							<p>High-yield study guides and programming notes covering C, C++, Java, Python, DSA, DBMS, and Web Development.</p>
+						</article>
+
+						<article class="card">
+							<div class="card-icon icon-amber" aria-hidden="true">
+								<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+									<path d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" stroke-linecap="round" stroke-linejoin="round"/>
+									<path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round"/>
+								</svg>
+							</div>
+							<h3>Student &amp; Document Utilities</h3>
+							<p>Essential daily tools including PDF conversion/compression, GPA/CGPA calculators, attendance planners, and salary hike estimators.</p>
+						</article>
+					</div>
+				</div>
+			</section>
+
+			<section class="section section-tint" id="screenshots">
+				<div class="container">
+					<div class="section-header">
+						<h2>App Screenshots</h2>
+						<p>Explore the CareerX experience across all 8 core modules. Click any screen to inspect it up close.</p>
+					</div>
+
+					<div class="gallery">
+						<figure class="screen-card" data-category="career" data-title="Home Dashboard">
+							<button type="button" class="screen-trigger" aria-label="View Home Dashboard screenshot">
+								<img src="assets/home.jpg" alt="CareerX Jobs and Career Preparation App Home Dashboard" loading="lazy">
+							</button>
+							<figcaption>
+								<strong>Home Dashboard</strong>
+								<span>Unified access to Resume, Roadmaps, Jobs, Exams &amp; Notes</span>
+							</figcaption>
+						</figure>
+
+						<figure class="screen-card" data-category="career" data-title="Career Roadmaps">
+							<button type="button" class="screen-trigger" aria-label="View Career Roadmaps screenshot">
+								<img src="assets/roadmap.jpg" alt="CareerX Step-by-Step Career Roadmaps" loading="lazy">
+							</button>
+							<figcaption>
+								<strong>Career Roadmaps</strong>
+								<span>Guided learning tracks for top software &amp; tech roles</span>
+							</figcaption>
+						</figure>
+
+						<figure class="screen-card" data-category="career" data-title="Jobs &amp; Internships">
+							<button type="button" class="screen-trigger" aria-label="View Jobs and Internships screenshot">
+								<img src="assets/jobs.jpg" alt="CareerX Top MNC Jobs and Requirements" loading="lazy">
+							</button>
+							<figcaption>
+								<strong>Jobs &amp; Internships</strong>
+								<span>Top MNC hiring alerts, walk-in drives &amp; fresher roles</span>
+							</figcaption>
+						</figure>
+
+						<figure class="screen-card" data-category="prep" data-title="Exam &amp; Mock Tests">
+							<button type="button" class="screen-trigger" aria-label="View Mock Tests screenshot">
+								<img src="assets/exam.jpg" alt="CareerX Practice and Crack Placements Mock Tests" loading="lazy">
+							</button>
+							<figcaption>
+								<strong>Exam &amp; Mock Tests</strong>
+								<span>TCS, Infosys &amp; topic assessments with instant scorecards</span>
+							</figcaption>
+						</figure>
+
+						<figure class="screen-card" data-category="prep" data-title="Interview Prep">
+							<button type="button" class="screen-trigger" aria-label="View Interview Preparation screenshot">
+								<img src="assets/interview.jpg" alt="CareerX Ace HR and Technical Interviews" loading="lazy">
+							</button>
+							<figcaption>
+								<strong>Interview Prep</strong>
+								<span>HR rounds, technical Q&amp;A, flashcards &amp; interview tips</span>
+							</figcaption>
+						</figure>
+
+						<figure class="screen-card" data-category="prep" data-title="Tech &amp; Coding Notes">
+							<button type="button" class="screen-trigger" aria-label="View Study Materials and Notes screenshot">
+								<img src="assets/notes.jpg" alt="CareerX Curated Tech and Coding Notes and Cheatsheets" loading="lazy">
+							</button>
+							<figcaption>
+								<strong>Tech &amp; Coding Notes</strong>
+								<span>Java, Python, DSA, C/C++, DBMS, Kotlin &amp; OS study guides</span>
+							</figcaption>
+						</figure>
+
+						<figure class="screen-card" data-category="tools" data-title="ATS Resume Builder">
+							<button type="button" class="screen-trigger" aria-label="View ATS Resume Builder screenshot">
+								<img src="assets/resume.jpg" alt="CareerX ATS-Friendly Resume Builder" loading="lazy">
+							</button>
+							<figcaption>
+								<strong>ATS Resume Builder</strong>
+								<span>Recruiter-approved templates with instant PDF export</span>
+							</figcaption>
+						</figure>
+
+						<figure class="screen-card" data-category="tools" data-title="Smart Tools Hub">
+							<button type="button" class="screen-trigger" aria-label="View Smart Career and Utility Tools screenshot">
+								<img src="assets/tools.jpg" alt="CareerX Smart Career and Utility Tools" loading="lazy">
+							</button>
+							<figcaption>
+								<strong>Smart Tools Hub</strong>
+								<span>PDF utilities, document scan, CGPA &amp; salary hike calculators</span>
+							</figcaption>
+						</figure>
+					</div>
+				</div>
+			</section>
+
+			<!-- About CareerX & Contact Section (from App AboutUsActivity) -->
+			<section class="section" id="contact">
+				<div class="container">
+					<div class="section-header" id="about">
+						<h2>About <span class="text-brand">CareerX</span></h2>
+						<p>Your Career. One App. Everything You Need to Prepare, Practice &amp; Get Hired.</p>
+					</div>
+
+					<div class="about-contact-grid">
+						<div class="about-panel">
+							<div class="about-body">
+								<h3>Your Career. One App.</h3>
+								<p>
+									Career preparation shouldn't mean searching through dozens of websites and apps. CareerX brings the essential tools, resources, practice, and opportunities you need into one place, empowering your professional success.
+								</p>
+
+								<div class="journey-strip" aria-label="Career journey stages">
+									<span class="journey-label">Your Career Journey</span>
+									<p class="journey-steps">Prepare &rarr; Practice &rarr; Improve &rarr; Apply &rarr; Get Hired</p>
+									<p class="journey-quote">Don't just prepare for your career. Build it.</p>
+								</div>
+
+								<h4>What You Can Do</h4>
+								<ul class="about-checklist">
+									<li>
+										<svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+										<span>Build a professional, ATS-ready resume</span>
+									</li>
+									<li>
+										<svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+										<span>Prepare for technical &amp; HR interviews</span>
+									</li>
+									<li>
+										<svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+										<span>Practice aptitude, technical &amp; mock exams</span>
+									</li>
+									<li>
+										<svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+										<span>Learn with notes, roadmaps &amp; 40+ smart tools</span>
+									</li>
+								</ul>
+							</div>
+
+							<div class="made-badge">
+								Made with <span aria-label="love">&#10084;&#65039;</span> in India
+							</div>
+						</div>
+
+						<div class="contact-panel" id="support">
+							<div>
+								<h3>Reach Out to Us</h3>
+								<p>We are always here to help you accelerate your career. Connect with us through support email or our official community channels.</p>
+
+								<div class="contact-links">
+									<a class="contact-row" href="mailto:careerx.app@gmail.com">
+										<span class="contact-row-icon" aria-hidden="true">
+											<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+												<path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round"/>
+											</svg>
+										</span>
+										<span class="contact-row-meta">
+											<strong>Email Support</strong>
+											<span>careerx.app@gmail.com</span>
+										</span>
+										<span class="contact-row-arrow" aria-hidden="true">&rarr;</span>
+									</a>
+
+									<a class="contact-row" href="https://t.me/CareerXOfficial" target="_blank" rel="noopener noreferrer">
+										<span class="contact-row-icon" aria-hidden="true">
+											<svg viewBox="0 0 24 24" fill="currentColor">
+												<path d="M11.944 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0a12 12 0 00-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 01.171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+											</svg>
+										</span>
+										<span class="contact-row-meta">
+											<strong>Telegram Community</strong>
+											<span>@CareerXOfficial</span>
+										</span>
+										<span class="contact-row-arrow" aria-hidden="true">&rarr;</span>
+									</a>
+
+									<a class="contact-row" href="privacy-policy.html">
+										<span class="contact-row-icon" aria-hidden="true">
+											<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+												<path d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" stroke-linecap="round" stroke-linejoin="round"/>
+											</svg>
+										</span>
+										<span class="contact-row-meta">
+											<strong>Privacy Policy &amp; Data Deletion</strong>
+											<span>View safety practices and deletion steps</span>
+										</span>
+										<span class="contact-row-arrow" aria-hidden="true">&rarr;</span>
+									</a>
+
+									<a class="contact-row" href="terms-and-conditions.html">
+										<span class="contact-row-icon" aria-hidden="true">
+											<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+												<path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" stroke-linecap="round" stroke-linejoin="round"/>
+											</svg>
+										</span>
+										<span class="contact-row-meta">
+											<strong>Terms &amp; Conditions</strong>
+											<span>Read license, fair use &amp; terms of use</span>
+										</span>
+										<span class="contact-row-arrow" aria-hidden="true">&rarr;</span>
+									</a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- Frequently Asked Questions (from App FaqActivity) -->
+			<section class="section section-tint" id="faq">
+				<div class="container">
+					<div class="section-header">
+						<h2>Frequently Asked <span class="text-brand">Questions</span></h2>
+						<p>Find quick answers to common questions about CareerX features, resumes, mock exams, and account safety.</p>
+					</div>
+
+					<div class="faq-list">
+						<div class="faq-item is-open">
+							<button type="button" class="faq-question" aria-expanded="true">
+								<span>What is CareerX?</span>
+								<span class="faq-plus" aria-hidden="true">+</span>
+							</button>
+							<div class="faq-answer">
+								<p>CareerX is your complete career companion built to guide you through every step of getting hired. You can follow structured Career Roadmaps, build an ATS-friendly resume, take practice exams, prepare for HR and technical interviews, read curated Study Materials &amp; Notes, use 40+ student and document utilities, and browse job updates.</p>
+							</div>
+						</div>
+
+						<div class="faq-item">
+							<button type="button" class="faq-question" aria-expanded="false">
+								<span>Is CareerX free to use?</span>
+								<span class="faq-plus" aria-hidden="true">+</span>
+							</button>
+							<div class="faq-answer">
+								<p>Yes! CareerX is free to use, giving students and job seekers full access to career roadmaps, mock exams, study notes, ATS resume templates, and utility tools.</p>
+							</div>
+						</div>
+
+						<div class="faq-item">
+							<button type="button" class="faq-question" aria-expanded="false">
+								<span>Is my data synced across my devices?</span>
+								<span class="faq-plus" aria-hidden="true">+</span>
+							</button>
+							<div class="faq-answer">
+								<p>Yes. When you sign in with your CareerX account or Google Sign-In, your profile details, resume details, exam scores, and study progress are securely backed up to your account.</p>
+							</div>
+						</div>
+
+						<div class="faq-item">
+							<button type="button" class="faq-question" aria-expanded="false">
+								<span>How will I build an ATS-friendly resume in a professional format?</span>
+								<span class="faq-plus" aria-hidden="true">+</span>
+							</button>
+							<div class="faq-answer">
+								<p>Open the Resume Builder module in the app, choose from recruiter-approved templates, and fill in your education, skills, projects, and experience. CareerX formats your details into a clean, ATS-ready PDF you can export directly on your phone.</p>
+							</div>
+						</div>
+
+						<div class="faq-item">
+							<button type="button" class="faq-question" aria-expanded="false">
+								<span>How does the Career Roadmap work?</span>
+								<span class="faq-plus" aria-hidden="true">+</span>
+							</button>
+							<div class="faq-answer">
+								<p>Career Roadmaps provide step-by-step learning tracks for Android, Full-Stack Web, AI &amp; ML, Cloud &amp; DevOps, Cybersecurity, and more, outlining the key milestones and skills required to reach your target role.</p>
+							</div>
+						</div>
+
+						<div class="faq-item">
+							<button type="button" class="faq-question" aria-expanded="false">
+								<span>How will I take an exam and see the results?</span>
+								<span class="faq-plus" aria-hidden="true">+</span>
+							</button>
+							<div class="faq-answer">
+								<p>Open Exam &amp; Test from the home dashboard and pick a company-focused mock test (such as TCS or Infosys) or topic assessment. Answer questions under the built-in timer and review your scorecard and detailed solutions immediately after finishing.</p>
+							</div>
+						</div>
+
+						<div class="faq-item">
+							<button type="button" class="faq-question" aria-expanded="false">
+								<span>How will I apply for jobs and check my applied jobs?</span>
+								<span class="faq-plus" aria-hidden="true">+</span>
+							</button>
+							<div class="faq-answer">
+								<p>Open the Jobs module to browse active hiring alerts, internships, and walk-in drives. Tap any role to review requirements and apply, and track your saved or applied roles from Profile &gt; Applied Jobs.</p>
+							</div>
+						</div>
+
+						<div class="faq-item">
+							<button type="button" class="faq-question" aria-expanded="false">
+								<span>How can I report a bug, suggest a feature, or delete my account?</span>
+								<span class="faq-plus" aria-hidden="true">+</span>
+							</button>
+							<div class="faq-answer">
+								<p>Use the Feedback option in Settings inside the app or email us directly at <a href="mailto:careerx.app@gmail.com">careerx.app@gmail.com</a>. To permanently delete your account, open Profile or Settings &gt; Delete Account in the app, or check our <a href="privacy-policy.html#account-deletion">Account Deletion guide</a>.</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="cta-banner">
+				<div class="container">
+					<div class="cta-box">
+						<div class="cta-copy">
+							<h2>Carry Your Entire Career Toolkit in Your Pocket</h2>
+							<p>Download CareerX on Google Play to access curated roadmaps, mock exams, ATS resume templates, study notes, and 40+ smart tools.</p>
+						</div>
+						<div class="cta-action">
+							<a class="btn btn-amber"
+								href="https://play.google.com/store/apps/details?id=com.careerx.app"
+								target="_blank"
+								rel="noopener noreferrer">
+								<span>Download on Google Play</span>
+								<svg class="btn-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+									<path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke-linecap="round" stroke-linejoin="round"/>
+								</svg>
+							</a>
+						</div>
+					</div>
+				</div>
 			</section>
 		</main>
 
-		<footer>
+		<footer class="footer">
 			<div class="container">
-				<p><strong>CareerX - Accelerate Your Professional Journey</strong></p>
-				<p>Curated roadmaps, interview preparation, ATS resumes, and smart student tools.</p>
-				<p>© CareerX. All Rights Reserved.</p>
+				<div class="footer-grid">
+					<div class="footer-brand">
+						<div class="footer-logo-row">
+							<img src="assets/logo.png" alt="CareerX Logo" width="48" height="48">
+							<div>
+								<strong>CareerX - Accelerate Your Professional Journey</strong>
+								<p class="footer-slogan"><em>Everything you need to Prepare, Practice &amp; Get Hired!</em></p>
+							</div>
+						</div>
+						<p class="footer-desc">Curated roadmaps, interview preparation, ATS resumes, and smart student tools.</p>
+					</div>
+
+					<div class="footer-col">
+						<h4>Explore</h4>
+						<a href="#top">Home</a>
+						<a href="#features">Features</a>
+						<a href="#screenshots">Screenshots</a>
+						<a href="#about">About Us</a>
+						<a href="#faq">FAQ</a>
+						<a href="#contact">Contact</a>
+					</div>
+
+					<div class="footer-col">
+						<h4>Legal &amp; App</h4>
+						<a href="privacy-policy.html">Privacy Policy</a>
+						<a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+						<a href="privacy-policy.html#account-deletion">Account Deletion</a>
+						<a href="https://t.me/CareerXOfficial" target="_blank" rel="noopener noreferrer">Telegram Community</a>
+						<a href="https://play.google.com/store/apps/details?id=com.careerx.app" target="_blank" rel="noopener noreferrer">Google Play</a>
+					</div>
+				</div>
+
+				<div class="footer-bottom">
+					<p>&copy; CareerX. All Rights Reserved.</p>
+					<span class="footer-dot" aria-hidden="true">|</span>
+					<p>Support: <a href="mailto:careerx.app@gmail.com">careerx.app@gmail.com</a></p>
+				</div>
 			</div>
 		</footer>
+
+		<button id="backToTop" class="back-to-top" type="button" aria-label="Go to top" title="Go to top">
+			<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+				<polyline points="18 15 12 9 6 15"></polyline>
+			</svg>
+		</button>
+
+		<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption" hidden>
+			<div class="lightbox-backdrop" data-close="true"></div>
+			<div class="lightbox-dialog">
+				<button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close screenshot preview">&#10005;</button>
+				<button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous screenshot">&#8249;</button>
+				<div class="lightbox-media">
+					<img id="lightboxImg" src="" alt="">
+					<div class="lightbox-bar">
+						<p id="lightboxCaption" class="lightbox-caption"></p>
+						<span id="lightboxCount" class="lightbox-count"></span>
+					</div>
+				</div>
+				<button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next screenshot">&#8250;</button>
+			</div>
+		</div>
 
 		<script src="js/main.js"></script>
 	</body>
